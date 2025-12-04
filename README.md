@@ -1,16 +1,33 @@
-# test_flutter_android
+# Test Flutter Android
 
-A new Flutter project.
+**Premier projet Flutter** pour se familiariser avec le développement mobile en **Dart**. Cette application est **expérimentale**, créée pour apprendre la structure d’un projet Flutter et la gestion du state.
 
-## Getting Started
+## Objectifs du projet
 
-This project is a starting point for a Flutter application.
+- Apprendre les bases de Flutter et Dart  
+- Comprendre la structure d’un projet Flutter  
+- Créer et organiser des **widgets réutilisables**  
+- Gérer le **state** avec Provider et FutureBuilder  
+- Manipuler des **modèles de données** et du **JSON**  
+- Tester l’intégration avec **Firebase**  
 
-A few resources to get you started if this is your first Flutter project:
+## Structure du projet
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- `lib/` : code source principal  
+  - `models/` : modèles de données (ex. `ServerModel`)  
+  - `providers/` : gestion du state avec Provider  
+  - `screens/` : pages et vues principales  
+  - `widgets/` : composants réutilisables  
+- `firebase_options.dart` : configuration Firebase  
+- `pubspec.yaml` : gestion des dépendances  
+- `assets/` : images et ressources  
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Fonctionnalités présentes
+
+- Navigation de base entre les écrans  
+- Liste de serveurs et de channels simulée  
+- Intégration avec Firebase pour la récupération et l’envoi de données  
+- Utilisation des modèles Dart pour structurer les données JSON  
+- Composants UI avec GlassMorphisme et CircleAvatar  
+
+> ⚠️ Ce projet n’est pas terminé et sert uniquement pour **l’apprentissage**.
