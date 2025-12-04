@@ -1,0 +1,5 @@
+https://github.com/avainfo/messaging-backend
+
+flutter run -d web-server
+
+flutte pub get

@@ -1,0 +1,14 @@
+# analysis_options.yaml
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    # avoid_print: false
+    # prefer_single_quotes: true
+
+# Définit la largeur maximale des lignes pour le formatteur Dart
+dart:
+  line-length: 60  # tu peux remplacer 120 par la valeur que tu veux
+
+formatter: 
+  trailing_commas: preserve
